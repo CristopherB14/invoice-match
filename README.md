@@ -85,6 +85,19 @@ sql/
   01_staging.sql         normalization and totals
   02_exceptions.sql      the four rules
 tests/                   unit and end-to-end tests
+data/                    sample synthetic dataset (regenerate with the command above)
+.github/workflows/       CI that runs the tests on every push
 ```
+
+## Contributing
+
+Issues and pull requests are welcome. If you have a reconciliation case these rules miss, open an
+issue with an anonymized example and I'll take a look.
+
+## License
+
+[MIT](LICENSE)
+
+---
 
 **Cristopher Benítez** · [LinkedIn](https://www.linkedin.com/in/cristopher-benitez) · [GitHub](https://github.com/CristopherB14)
